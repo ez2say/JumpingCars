@@ -1,0 +1,12 @@
+# ninja log v5
+117	1208	7935961616898321	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	32c1a5430283efde
+1236	1673	7935961621402229	E:/Unity/JumpingCar/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/3c3a1g30/obj/arm64-v8a/libswappywrapper.so	84d5dca19c855384
+69	10472	7935961709063576	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	657d89c220019d68
+42	10481	7935961709063576	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	52db00015df81d17
+1	10513	7935961709869027	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	1e8496b5483366b4
+101	10536	7935961710049042	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	990cb1041a5b4cc4
+56	10632	7935961711098872	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	5dc80ea0333f7e13
+28	10941	7935961714260913	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	d447002912c7766a
+86	10998	7935961714831973	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	b60941f44bd0901d
+16	11114	7935961715700507	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	b587b9bfc5811d19
+11115	11276	7935961717672848	E:/Unity/JumpingCar/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/3c3a1g30/obj/arm64-v8a/libgame.so	7747371e3cc35455

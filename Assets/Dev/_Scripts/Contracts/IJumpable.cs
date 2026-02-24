@@ -1,5 +1,6 @@
 public interface IJumpable
 {
-    void Jump();
+    void HandleJump(bool isPressed, bool isHeld);
+
     bool IsGrounded { get; }
 }

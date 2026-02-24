@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f19842d4e34da2544901665c5c850e4a, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Assembly-CSharp::GameConfigSO
+  _tapJumpForce: 7
+  _holdJumpForce: 10
+  _roadHeight: 2
+  _visibleRoadCount: 4
+  _roadWidth: 10
+  _playerSpeed: 5
+  _gravityScale: 2
+  _carSpeed: 3
+  _carSpeedIncreasePerLevel: 0.1
+  _carSpeedIncreaseInterval: 3
+  _carSpawnChance: 0.4
+  _minCarSpawnRoad: 1
+  _cameraFollowSpeed: 5
+  _cameraVerticalOffset: 2
